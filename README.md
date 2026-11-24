@@ -1,5 +1,63 @@
 # Closure / WriteGuard
 
+## Continuum workstream
+
+This repository now also contains the first isolated slice of **Continuum**, a
+provider-driven API migration compatibility platform. The authoritative
+Continuum brief is intentionally implemented behind new `@continuum/*`
+boundaries; it does not rebrand or copy WriteGuard internals.
+
+Run the credential-free DirectShop proof:
+
+```powershell
+pnpm install --frozen-lockfile
+pnpm continuum:verify
+```
+
+The flow proves:
+
+`campaign -> deterministic analysis -> validated plan -> bounded patch -> tests -> persisted result`
+
+It uses a clearly labeled deterministic fixture adapter and a local PR preview.
+Without `DATABASE_URL` it uses local JSON development persistence. With a
+configured CockroachDB URL it uses the transactional SQL store with ordered
+events, immutable checkpoints, leases, and recovery-safe publication state. It
+makes no Bedrock, CockroachDB Cloud, or GitHub call unless the corresponding
+live adapter is explicitly configured. Start with the
+[Milestone 0 design freeze](docs/continuum/MILESTONE_0.md), the
+[implementation plan](docs/continuum/IMPLEMENTATION_PLAN.md), and the
+[external setup checklist](docs/continuum/EXTERNAL_SETUP.md).
+
+Run the live local-CockroachDB gate after following that checklist:
+
+```powershell
+$env:DATABASE_URL = "postgresql://root@localhost:26257/defaultdb?sslmode=disable"
+pnpm continuum:verify:db
+Remove-Item Env:DATABASE_URL
+```
+
+A real, explicitly opt-in Amazon Bedrock Runtime `Converse` integration is
+implemented. Credential-free tests exercise the same JSON-schema requests with
+an injected transport; they are never labeled as live evidence. The live gate
+passed on 2026-08-11 with the US Claude Sonnet 4.6 inference profile. After
+completing the Bedrock section of the external setup checklist, run:
+
+```powershell
+$env:CONTINUUM_AGENT_ADAPTER = "bedrock"
+$env:RUN_CONTINUUM_BEDROCK_LIVE = "1"
+$env:AWS_REGION = "<your-region>"
+$env:BEDROCK_MODEL_ID = "<your-structured-output-capable-model-or-profile>"
+pnpm continuum:test:bedrock:live
+pnpm continuum:demo
+Remove-Item Env:CONTINUUM_AGENT_ADAPTER, Env:RUN_CONTINUUM_BEDROCK_LIVE
+Remove-Item Env:AWS_REGION, Env:BEDROCK_MODEL_ID
+```
+
+The adapter uses the AWS SDK credential chain; do not place access keys in these
+commands or repository files. See the
+[Milestone 2 status](docs/continuum/MILESTONE_2_BEDROCK.md) for the exact proven
+boundary and live-gate evidence.
+
 WriteGuard is a small TypeScript execution guard for consequential external writes. It proves one narrow thesis: when an external action succeeds but the caller loses the acknowledgement, a retry should reconcile the uncertain result before it considers executing the action again.
 
 It is intended for agent-tool, backend, platform, reliability, and payments developers evaluating how to protect consequential provider actions without putting a model in the enforcement path.

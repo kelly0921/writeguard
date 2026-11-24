@@ -58,7 +58,17 @@
     "validate:build-week-iteration-5": "node scripts/validate-build-week-iteration-5.mjs",
     "validate:evaluation-ci": "node scripts/validate-evaluation-ci.mjs",
     "docs:scan": "node scripts/scan-documentation-paths.mjs",
-    "inspect": "tsx apps/refund-demo/src/cli.ts inspect"
+    "inspect": "tsx apps/refund-demo/src/cli.ts inspect",
+    "continuum:demo": "tsx apps/continuum-cli/src/cli.ts",
+    "continuum:db:doctor": "tsx packages/continuum-db/src/doctor.ts",
+    "continuum:db:migrate": "tsx packages/continuum-db/src/migrate.ts",
+    "continuum:format": "node scripts/check-continuum-format.mjs",
+    "continuum:lint": "node scripts/lint-continuum.mjs",
+    "continuum:test": "vitest run --configLoader runner tests/continuum-domain.test.ts tests/continuum-security.test.ts tests/continuum-database.test.ts tests/continuum-bedrock.test.ts tests/continuum-vertical-slice.integration.test.ts tests/continuum-repair.integration.test.ts",
+    "continuum:test:db": "vitest run --configLoader runner tests/continuum-cockroach.integration.test.ts",
+    "continuum:test:bedrock:live": "node scripts/check-continuum-bedrock-live.mjs && vitest run --configLoader runner tests/continuum-bedrock-live.integration.test.ts",
+    "continuum:verify:db": "pnpm continuum:db:doctor && pnpm continuum:db:migrate && pnpm continuum:test:db",
+    "continuum:verify": "pnpm continuum:format && pnpm continuum:lint && pnpm typecheck && pnpm continuum:test && pnpm security:scan && pnpm build && pnpm continuum:demo"
   },
   "devDependencies": {
     "@closure/writeguard": "workspace:*",

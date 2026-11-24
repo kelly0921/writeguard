@@ -1,0 +1,39 @@
+{
+  "name": "writeguard-demo-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audio": "node scripts/generate-soundtrack.mjs",
+    "transcribe": "node scripts/transcribe-voiceover.mjs",
+    "captions": "node scripts/build-captions.mjs",
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render": "npm run audio && remotion render src/index.ts WriteGuardDemo ../media/writeguard-demo.mp4 --codec=h264 --crf=18 --audio-codec=aac --pixel-format=yuv420p",
+    "render:terminal": "npm run audio && npm run captions && remotion render src/index.ts WriteGuardTerminalDemo ../media/writeguard-terminal-demo.mp4 --codec=h264 --crf=18 --audio-codec=aac --pixel-format=yuv420p",
+    "still:terminal-problem": "remotion still src/index.ts WriteGuardTerminalDemo out/terminal-problem.png --frame=480",
+    "still:terminal-workflow": "remotion still src/index.ts WriteGuardTerminalDemo out/terminal-workflow.png --frame=1350",
+    "still:terminal-approval": "remotion still src/index.ts WriteGuardTerminalDemo out/terminal-approval.png --frame=1800",
+    "still:terminal-receipt": "remotion still src/index.ts WriteGuardTerminalDemo out/terminal-receipt.png --frame=2600",
+    "still:terminal-close": "remotion still src/index.ts WriteGuardTerminalDemo out/terminal-close.png --frame=3000",
+    "still:hook": "remotion still src/index.ts WriteGuardDemo out/hook.png --frame=75",
+    "still:problem": "remotion still src/index.ts WriteGuardDemo out/problem.png --frame=330",
+    "still:journey": "remotion still src/index.ts WriteGuardDemo out/journey.png --frame=945",
+    "still:receipt": "remotion still src/index.ts WriteGuardDemo out/receipt.png --frame=1650",
+    "still:close": "remotion still src/index.ts WriteGuardDemo out/close.png --frame=2160"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.496",
+    "@remotion/cli": "4.0.496",
+    "@remotion/install-whisper-cpp": "4.0.496",
+    "@remotion/media": "4.0.496",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "remotion": "4.0.496"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

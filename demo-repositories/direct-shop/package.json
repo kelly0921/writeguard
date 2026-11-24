@@ -1,0 +1,13 @@
+{
+  "name": "direct-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@paykit/sdk": "1.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/checkout.test.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

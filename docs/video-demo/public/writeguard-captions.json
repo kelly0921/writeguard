@@ -1,0 +1,310 @@
+[
+  {
+    "text": "AI agents can perform useful work,",
+    "startMs": 0,
+    "endMs": 2880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "but consequential actions create a difficult",
+    "startMs": 2880,
+    "endMs": 5760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "reliability problem.",
+    "startMs": 5760,
+    "endMs": 6720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Imagine that an agent sends a",
+    "startMs": 6720,
+    "endMs": 8820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "refund request.",
+    "startMs": 8820,
+    "endMs": 9520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The provider completes the refund, but",
+    "startMs": 9520,
+    "endMs": 11824,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "the acknowledgement never arrives.",
+    "startMs": 11824,
+    "endMs": 13360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "If the agent retries blindly, the",
+    "startMs": 13360,
+    "endMs": 15660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "same customer could be refunded twice.",
+    "startMs": 15660,
+    "endMs": 17960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "WriteGuard is designed to protect this",
+    "startMs": 17960,
+    "endMs": 20240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "execution boundary.",
+    "startMs": 20240,
+    "endMs": 21000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "It helps the developer identify a",
+    "startMs": 21000,
+    "endMs": 23640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "stable business operation, review the recommended",
+    "startMs": 23640,
+    "endMs": 26280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "policy, explicitly approve the decision, and",
+    "startMs": 26280,
+    "endMs": 28920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "generate a guarded integration.",
+    "startMs": 28920,
+    "endMs": 30680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The workflow begins in the terminal.",
+    "startMs": 30680,
+    "endMs": 33194,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "We normalize the tool, analyze its",
+    "startMs": 33194,
+    "endMs": 35709,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "behavior, review the recommendation, and approve",
+    "startMs": 35709,
+    "endMs": 38223,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "the selected policy.",
+    "startMs": 38223,
+    "endMs": 39480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "WriteGuard then generates a typed wrapper",
+    "startMs": 39480,
+    "endMs": 42093,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "and failure tests.",
+    "startMs": 42093,
+    "endMs": 43400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Finally, the verification command checks artifact",
+    "startMs": 43400,
+    "endMs": 46871,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "integrity, public compilation, and supported simulated",
+    "startMs": 46871,
+    "endMs": 50343,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "failure behavior.",
+    "startMs": 50343,
+    "endMs": 51500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The distinction between recommendation and approval",
+    "startMs": 51500,
+    "endMs": 56009,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "matters.",
+    "startMs": 56009,
+    "endMs": 56760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "GPT-5.6 can analyze the tool and",
+    "startMs": 56760,
+    "endMs": 58920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "recommend a strategy, but it does",
+    "startMs": 58920,
+    "endMs": 61080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "not approve the policy or control",
+    "startMs": 61080,
+    "endMs": 63240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "execution.",
+    "startMs": 63240,
+    "endMs": 63600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "That responsibility stays with the developer.",
+    "startMs": 63600,
+    "endMs": 66240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "In the simulated example, an unsafe",
+    "startMs": 66240,
+    "endMs": 68952,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "retry creates two effects.",
+    "startMs": 68952,
+    "endMs": 70760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The guarded workflow keeps both attempts",
+    "startMs": 70760,
+    "endMs": 72860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "connected to the same business operation.",
+    "startMs": 72860,
+    "endMs": 74960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "It produces one simulated effect.",
+    "startMs": 74960,
+    "endMs": 77560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "The verification receipt also states its",
+    "startMs": 77560,
+    "endMs": 80269,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "limitations.",
+    "startMs": 80269,
+    "endMs": 80720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Passing simulated tests does not prove",
+    "startMs": 80720,
+    "endMs": 83450,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "real-provider behavior.",
+    "startMs": 83450,
+    "endMs": 84360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "Provider-specific semantics remain unverified until the",
+    "startMs": 84360,
+    "endMs": 87982,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "appropriate integration tests actually run.",
+    "startMs": 87982,
+    "endMs": 91000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "WriteGuard turns uncertain agent actions into",
+    "startMs": 91000,
+    "endMs": 94040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "explicit, reviewable, and verifiable execution decisions.",
+    "startMs": 94040,
+    "endMs": 97080,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

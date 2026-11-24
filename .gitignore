@@ -3,10 +3,14 @@ node_modules/
 dist/
 coverage/
 .env
+.env.local
+.env.*.local
 .env.pilot
+.vercel/
 .docker-config/
 .tmp/
 .writeguard/
+evidence/continuum/runtime/
 packages/writeguard/migrations/
 .codex-*/
 *.log
