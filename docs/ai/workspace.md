@@ -54,6 +54,10 @@ Limits:
 - `pnpm security:audit` reports published advisories against the locked dependencies, so the hosted
   `pilot-ready` job is expected to fail on any branch until a separate dependency update. This
   migration changes no dependency.
+- `pnpm security:scan-history` fails, and so does the hosted `Repository history safety` job on any branch.
+  It scans every fetched branch and matches made-up tokens in a redaction test on
+  `backup/local-2026-11-23` (`tests/continuum-security.test.ts`, lines 45, 46 and 51). The history of
+  `master` has no matches. Clearing it means changing the scanner or that branch, so it is left for a decision.
 - `evaluate:local` needs access to the npm registry. Behind a TLS-inspecting proxy, npm also needs its
   `cafile` setting, because the evaluator passes on only a short list of environment variables.
 - Not run: Windows, macOS, Docker Compose, live OpenAI, Stripe test mode and package publication.
