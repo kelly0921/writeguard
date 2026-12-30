@@ -14,10 +14,10 @@ export const jsonValueSchema: z.ZodType<JsonValue> = z.lazy(() =>
     z.boolean(),
     z.null(),
     z.array(jsonValueSchema),
-    z.record(jsonValueSchema)
+    z.record(z.string(), jsonValueSchema)
   ])
 );
-export const jsonObjectSchema: z.ZodType<JsonObject> = z.record(jsonValueSchema);
+export const jsonObjectSchema: z.ZodType<JsonObject> = z.record(z.string(), jsonValueSchema);
 
 const contractVersionSchema = z.literal(analysisContractVersion);
 const identifierSchema = z.string().min(1).max(200).regex(/^[A-Za-z0-9_.:-]+$/);

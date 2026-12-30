@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "fixtures": [
+    {
+      "name": "AWS access key",
+      "path": "tests/continuum-security.test.ts",
+      "blob": "60e77d6684f674735626623863aba919e320f1f0",
+      "sha256": "743554670c6065b3f7f13ac4f07e392f977b3556ceb7457411633c454bcbece8",
+      "reason": "Synthetic example in the reviewed Continuum redaction test; exact immutable blob only. Never a live credential."
+    },
+    {
+      "name": "GitHub token",
+      "path": "tests/continuum-security.test.ts",
+      "blob": "60e77d6684f674735626623863aba919e320f1f0",
+      "sha256": "442448cbd2b633ea8acaed6be98e5b8f96f0a2ca95d2ee1dba67499d98cb3ed3",
+      "reason": "Synthetic example in the reviewed Continuum redaction test; exact immutable blob only. Never a live credential."
+    }
+  ]
+}

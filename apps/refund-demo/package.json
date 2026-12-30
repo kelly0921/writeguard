@@ -7,8 +7,8 @@
     "@writeguard/core": "workspace:*",
     "@writeguard/sdk": "workspace:*",
     "@writeguard/stripe-adapter": "workspace:*",
-    "dotenv": "^17.0.0",
-    "pg": "^8.16.0",
-    "zod": "^3.25.0"
+    "dotenv": "^17.4.2",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
   }
 }

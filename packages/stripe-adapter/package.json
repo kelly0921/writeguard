@@ -6,7 +6,7 @@
   "exports": "./src/index.ts",
   "dependencies": {
     "@writeguard/core": "workspace:*",
-    "stripe": "^22.1.0",
-    "zod": "^3.25.0"
+    "stripe": "^22.6.2",
+    "zod": "^4.6.7"
   }
 }

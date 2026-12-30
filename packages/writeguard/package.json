@@ -53,12 +53,12 @@
     "build": "node scripts/build.mjs"
   },
   "dependencies": {
-    "pg": "^8.16.0",
-    "zod": "^3.25.0"
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/pg": "^8.15.0",
-    "typescript": "^5.8.0"
+    "@types/pg": "^8.23.1",
+    "typescript": "^5.9.3"
   },
   "publishConfig": {
     "access": "public",
