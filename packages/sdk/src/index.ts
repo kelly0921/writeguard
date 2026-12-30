@@ -193,7 +193,7 @@ const optionEnvelopeSchema = z.object({
       framework: z.string().min(1).max(100),
       toolName: z.string().min(1).max(200),
       toolCallId: z.string().min(1).max(512),
-      metadata: z.record(z.unknown()).optional()
+      metadata: z.record(z.string(), z.unknown()).optional()
     })
     .optional()
 });
@@ -212,7 +212,7 @@ const observationEnvelopeSchema = z.object({
       framework: z.string().min(1).max(100),
       toolName: z.string().min(1).max(200),
       toolCallId: z.string().min(1).max(512),
-      metadata: z.record(z.unknown()).optional()
+      metadata: z.record(z.string(), z.unknown()).optional()
     })
     .optional()
 });

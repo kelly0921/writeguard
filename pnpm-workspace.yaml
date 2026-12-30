@@ -10,3 +10,7 @@ confirmModulesPurge: false
 # OneDrive can hold pnpm's hard-linked package files open during a reinstall.
 # Copying packages keeps local development deterministic on this Windows workspace.
 packageImportMethod: copy
+
+# The legacy Drizzle loader pins an affected development-only esbuild release.
+overrides:
+  '@esbuild-kit/core-utils>esbuild': '0.25.12'

@@ -5,8 +5,8 @@
   "type": "module",
   "dependencies": {
     "@closure/writeguard": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "pg": "^8.16.0",
-    "zod": "^3.25.0"
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
   }
 }

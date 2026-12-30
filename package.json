@@ -74,16 +74,16 @@
     "@closure/writeguard": "workspace:*",
     "@closure/writeguard-analyzer-openai": "workspace:*",
     "@closure/writeguard-generator": "workspace:*",
+    "@types/node": "^24.19.5",
+    "@types/pg": "^8.23.1",
     "@writeguard/core": "workspace:*",
     "@writeguard/sdk": "workspace:*",
     "@writeguard/stripe-adapter": "workspace:*",
-    "@types/node": "^24.0.0",
-    "@types/pg": "^8.15.0",
-    "cross-env": "^10.0.0",
-    "drizzle-kit": "^0.31.0",
-    "pg": "^8.16.0",
-    "tsx": "^4.20.0",
-    "typescript": "^5.8.0",
-    "vitest": "^3.2.0"
+    "cross-env": "^10.1.0",
+    "drizzle-kit": "^0.31.11",
+    "pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
   }
 }
